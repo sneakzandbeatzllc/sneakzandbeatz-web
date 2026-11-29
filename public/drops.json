@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-11-29T07:50:52+00:00",
+  "generated_utc": "2026-11-29T11:00:23+00:00",
   "items": [
     {
       "id": "959632b05ca3",
@@ -13,6 +13,30 @@
       "relative_time": "today",
       "score": 3.0,
       "release_badge": "Drops This Week"
+    },
+    {
+      "id": "d339cc582b52",
+      "pillar": "sneakers",
+      "title": "SoleFly x Air Jordan 5 Releases December 2026",
+      "source": "Sneakerfiles",
+      "source_url": "https://www.sneakerfiles.com/solefly-air-jordan-5-2026/",
+      "thumbnail": "/drops/thumbs/d339cc582b52.jpg",
+      "published": "2026-11-29T02:41:38",
+      "relative_time": "today",
+      "score": 2.4,
+      "release_badge": "Drops Next Month"
+    },
+    {
+      "id": "e8b5354d60c3",
+      "pillar": "sneakers",
+      "title": "Air Jordan 10 “Sacramento” Returns December 2026",
+      "source": "Sneakerfiles",
+      "source_url": "https://www.sneakerfiles.com/air-jordan-10-sacramento-2026/",
+      "thumbnail": "/drops/thumbs/e8b5354d60c3.jpg",
+      "published": "2026-11-29T02:25:57",
+      "relative_time": "today",
+      "score": 2.4,
+      "release_badge": "Drops Next Month"
     },
     {
       "id": "d51dc8a1c931",
@@ -70,30 +94,6 @@
       "source_url": "https://www.nicekicks.com/michael-jordans-4-best-moments-in-the-air-jordan-4/",
       "thumbnail": "/drops/thumbs/2a37f1669e66.jpg",
       "published": "2026-11-24T13:59:27",
-      "relative_time": "today",
-      "score": 2.0,
-      "release_badge": ""
-    },
-    {
-      "id": "f197567c0026",
-      "pillar": "sneakers",
-      "title": "Air Jordan 4 “Punk” Releases Fall 2027",
-      "source": "Sneakerfiles",
-      "source_url": "https://www.sneakerfiles.com/air-jordan-4-punk/",
-      "thumbnail": "/drops/thumbs/f197567c0026.jpg",
-      "published": "2026-11-20T15:33:21",
-      "relative_time": "today",
-      "score": 2.0,
-      "release_badge": ""
-    },
-    {
-      "id": "0ce862bf68c6",
-      "pillar": "sneakers",
-      "title": "Air Jordan 14 “Blue Ferrari” Releases July 2027",
-      "source": "Sneakerfiles",
-      "source_url": "https://www.sneakerfiles.com/air-jordan-14-blue-ferrari/",
-      "thumbnail": "/drops/thumbs/0ce862bf68c6.jpg",
-      "published": "2026-11-20T15:31:24",
       "relative_time": "today",
       "score": 2.0,
       "release_badge": ""
@@ -267,24 +267,24 @@
       "release_badge": ""
     },
     {
-      "id": "20922eb2dfc8",
+      "id": "46f6b6255f13",
       "pillar": "anime",
-      "title": "Shirokuro's Mobgao Reijō Manga Gets TV 'Light Anime' Starting on January 7",
+      "title": "Oblivion Battery 2nd Season Anime Debuts in April 2027; More Cast, Teaser Video Revealed",
       "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-11-28/shirokuro-mobgao-reijo-manga-gets-tv-light-anime-starting-on-january-7/.244281",
-      "thumbnail": "/drops/thumbs/20922eb2dfc8.jpg",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-11-29/oblivion-battery-2nd-season-anime-debuts-in-april-2027-more-cast-teaser-video-revealed/.244289",
+      "thumbnail": "/drops/thumbs/46f6b6255f13.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
       "release_badge": ""
     },
     {
-      "id": "1ae510e36e18",
+      "id": "7ea3d284f9f5",
       "pillar": "anime",
-      "title": "Free Fire: Daybreak TV Anime Confirms April 2027 Debut in 2nd Trailer",
+      "title": "Dengeki Daisy Anime's 2nd Trailer Unveils 4 New Cast, Theme Songs, January 9 Debut",
       "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-11-28/free-fire-daybreak-tv-anime-confirms-april-2027-debut-in-2nd-trailer/.244283",
-      "thumbnail": "/drops/thumbs/1ae510e36e18.jpg",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-11-29/dengeki-daisy-anime-2nd-trailer-unveils-4-new-cast-theme-songs-january-9-debut/.244290",
+      "thumbnail": "/drops/thumbs/7ea3d284f9f5.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -390,9 +390,9 @@
   "homepage": [
     "959632b05ca3",
     "bc24d5915184",
-    "d51dc8a1c931",
+    "d339cc582b52",
     "6b565772580f",
-    "9ccb5b5df58f",
+    "e8b5354d60c3",
     "84224bcd8b4a"
   ]
 }
