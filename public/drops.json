@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-11-28T22:14:42+00:00",
+  "generated_utc": "2026-11-29T01:26:57+00:00",
   "items": [
     {
       "id": "959632b05ca3",
@@ -207,6 +207,18 @@
       "release_badge": ""
     },
     {
+      "id": "df4ff788f741",
+      "pillar": "anime",
+      "title": "Jujutsu Kaisen Star Drops Major Season 4 Tease, And Fans Should Get Hyped (Exclusive)",
+      "source": "ScreenRant/Anime",
+      "source_url": "https://screenrant.com/jujutsu-kaisen-season-4-tease-adam-mc-arthur/",
+      "thumbnail": "/drops/thumbs/df4ff788f741.jpg",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
       "id": "97266bfa5f8d",
       "pillar": "anime",
       "title": "Naruto movie officially casts fan-favorite actor for key role",
@@ -231,6 +243,18 @@
       "release_badge": ""
     },
     {
+      "id": "fb7a3af8cf39",
+      "pillar": "anime",
+      "title": "All of One Piece’s Major Villains, Ranked",
+      "source": "ScreenRant/Anime",
+      "source_url": "https://screenrant.com/every-one-piece-villain-ranked-weakest-strongest/",
+      "thumbnail": "/drops/thumbs/fb7a3af8cf39.png",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
       "id": "5024e431a4d7",
       "pillar": "anime",
       "title": "My Hero Academia: Who Are The Top 10 Pro Heroes?",
@@ -243,60 +267,36 @@
       "release_badge": ""
     },
     {
-      "id": "d6ef638b1bd3",
+      "id": "8988135b4431",
       "pillar": "anime",
-      "title": "6 Best Anime Masterminds Who Planned Their Own Defeat",
-      "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/anime-masterminds-planned-own-defeat/",
-      "thumbnail": "/drops/thumbs/d6ef638b1bd3.png",
+      "title": "Fuyu Yukimiya Launches Girl Meets Cakeboy Manga",
+      "source": "AnimeNewsNetwork",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-11-28/fuyu-yukimiya-launches-girl-meets-cakeboy-manga/.243920",
+      "thumbnail": "/drops/thumbs/8988135b4431.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
       "release_badge": ""
     },
     {
-      "id": "9b78071cf70e",
+      "id": "58d01a9cf4a2",
       "pillar": "anime",
-      "title": "4 Years Later, Netflix's Best Isekai Fantasy Is This Genre Deconstruction That's The Perfect Weekend Binge",
-      "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/netflix-best-isekai-uncle-from-another-world/",
-      "thumbnail": "/drops/thumbs/9b78071cf70e.png",
+      "title": "Sty's The Sorcery Emperor's Aide Breaks the Second Catastrophe Novels Get Manga Adaptation",
+      "source": "AnimeNewsNetwork",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-11-28/sty-the-sorcery-emperor-aide-breaks-the-second-catastrophe-novels-get-manga-adaptation/.244083",
+      "thumbnail": "/drops/thumbs/58d01a9cf4a2.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
       "release_badge": ""
     },
     {
-      "id": "52e40206c996",
-      "pillar": "anime",
-      "title": "8 Shonen Masterpieces Fans Can Binge-Watch in a Single Weekend",
-      "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/best-shonen-anime-binge-one-weekend/",
-      "thumbnail": "/drops/thumbs/52e40206c996.png",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
-      "id": "31800330f840",
-      "pillar": "anime",
-      "title": "Pokémon’s Anime Officially Announces 2027 Update, Leaving Its Future In Jeopardy",
-      "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/pokemon-anime-2027-hiatus-future-jeopardy/",
-      "thumbnail": "/drops/thumbs/31800330f840.jpg",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
-      "id": "733d83e59700",
+      "id": "84224bcd8b4a",
       "pillar": "gaming",
-      "title": "Poll What Review Score Would You Give GTA 6?",
+      "title": "News GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy",
       "source": "PushSquare",
-      "source_url": "https://www.pushsquare.com/features/poll-what-review-score-would-you-give-gta-6",
-      "thumbnail": "/drops/thumbs/733d83e59700.jpg",
+      "source_url": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
+      "thumbnail": "/drops/thumbs/84224bcd8b4a.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -393,6 +393,6 @@
     "d51dc8a1c931",
     "6b565772580f",
     "9ccb5b5df58f",
-    "733d83e59700"
+    "84224bcd8b4a"
   ]
 }
