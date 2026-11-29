@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-11-29T17:03:37+00:00",
+  "generated_utc": "2026-11-29T20:05:28+00:00",
   "source": "drops_feed_direct_scrape",
   "items": [
     {
@@ -151,13 +151,6 @@
       "article_slug": null
     },
     {
-      "title": "My Hero Academia: Who Are The Top 10 Pro Heroes?",
-      "url": "https://screenrant.com/my-hero-academia-top-10-pro-heroes/",
-      "pillar": "anime",
-      "score": 1.0,
-      "article_slug": null
-    },
-    {
       "title": "Umineko - When They Cry Visual Novel Gets New Anime",
       "url": "https://www.animenewsnetwork.com/news/2026-11-29/umineko-when-they-cry-visual-novel-gets-new-anime/.244297",
       "pillar": "anime",
@@ -167,6 +160,13 @@
     {
       "title": "Oblivion Battery 2nd Season Anime Debuts in April 2027; More Cast, Teaser Video Revealed",
       "url": "https://www.animenewsnetwork.com/news/2026-11-29/oblivion-battery-2nd-season-anime-debuts-in-april-2027-more-cast-teaser-video-revealed/.244289",
+      "pillar": "anime",
+      "score": 1.0,
+      "article_slug": null
+    },
+    {
+      "title": "Dengeki Daisy Anime's 2nd Trailer Unveils 4 New Cast, Theme Songs, January 9 Debut",
+      "url": "https://www.animenewsnetwork.com/news/2026-11-29/dengeki-daisy-anime-2nd-trailer-unveils-4-new-cast-theme-songs-january-9-debut/.244290",
       "pillar": "anime",
       "score": 1.0,
       "article_slug": null
