@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-11-30T02:16:04+00:00",
+  "generated_utc": "2026-11-30T05:17:25+00:00",
   "items": [
     {
       "id": "959632b05ca3",
@@ -195,18 +195,6 @@
       "release_badge": ""
     },
     {
-      "id": "df4ff788f741",
-      "pillar": "anime",
-      "title": "Jujutsu Kaisen Star Drops Major Season 4 Tease, And Fans Should Get Hyped (Exclusive)",
-      "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/jujutsu-kaisen-season-4-tease-adam-mc-arthur/",
-      "thumbnail": "/drops/thumbs/df4ff788f741.jpg",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
       "id": "97266bfa5f8d",
       "pillar": "anime",
       "title": "Naruto movie officially casts fan-favorite actor for key role",
@@ -231,24 +219,36 @@
       "release_badge": ""
     },
     {
-      "id": "4b8e5cc4182f",
+      "id": "78964c6c7dca",
       "pillar": "anime",
-      "title": "Umineko - When They Cry Visual Novel Gets New Anime",
+      "title": "The World's Strongest Witch Anime Casts Minami Takahashi",
       "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-11-29/umineko-when-they-cry-visual-novel-gets-new-anime/.244297",
-      "thumbnail": "/drops/thumbs/4b8e5cc4182f.webp",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-11-29/the-world-strongest-witch-anime-casts-minami-takahashi/.244311",
+      "thumbnail": "/drops/thumbs/78964c6c7dca.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
       "release_badge": ""
     },
     {
-      "id": "46f6b6255f13",
+      "id": "31eefa49ea90",
       "pillar": "anime",
-      "title": "Oblivion Battery 2nd Season Anime Debuts in April 2027; More Cast, Teaser Video Revealed",
+      "title": "7 Most Relaxing Isekai Anime With Wildly Overpowered Main Heroes",
+      "source": "ScreenRant/Anime",
+      "source_url": "https://screenrant.com/most-relaxing-isekai-anime-overpowered-hero/",
+      "thumbnail": "/drops/thumbs/31eefa49ea90.png",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
+      "id": "4b8e5cc4182f",
+      "pillar": "anime",
+      "title": "Umineko - When They Cry Visual Novel Gets New Anime",
       "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-11-29/oblivion-battery-2nd-season-anime-debuts-in-april-2027-more-cast-teaser-video-revealed/.244289",
-      "thumbnail": "/drops/thumbs/46f6b6255f13.jpg",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-11-29/umineko-when-they-cry-visual-novel-gets-new-anime/.244297",
+      "thumbnail": "/drops/thumbs/4b8e5cc4182f.webp",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -267,12 +267,12 @@
       "release_badge": ""
     },
     {
-      "id": "7ea3d284f9f5",
+      "id": "46f6b6255f13",
       "pillar": "anime",
-      "title": "Dengeki Daisy Anime's 2nd Trailer Unveils 4 New Cast, Theme Songs, January 9 Debut",
+      "title": "Oblivion Battery 2nd Season Anime Debuts in April 2027; More Cast, Teaser Video Revealed",
       "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-11-29/dengeki-daisy-anime-2nd-trailer-unveils-4-new-cast-theme-songs-january-9-debut/.244290",
-      "thumbnail": "/drops/thumbs/7ea3d284f9f5.jpg",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-11-29/oblivion-battery-2nd-season-anime-debuts-in-april-2027-more-cast-teaser-video-revealed/.244289",
+      "thumbnail": "/drops/thumbs/46f6b6255f13.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -391,7 +391,7 @@
     "959632b05ca3",
     "9ab994e48825",
     "d339cc582b52",
-    "df4ff788f741",
+    "97266bfa5f8d",
     "e8b5354d60c3",
     "84224bcd8b4a"
   ]
