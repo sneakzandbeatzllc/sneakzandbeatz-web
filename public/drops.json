@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-11-30T18:36:08+00:00",
+  "generated_utc": "2026-11-30T21:50:54+00:00",
   "items": [
     {
       "id": "959632b05ca3",
@@ -39,18 +39,6 @@
       "release_badge": "Drops Next Month"
     },
     {
-      "id": "d51dc8a1c931",
-      "pillar": "sneakers",
-      "title": "Air Jordan 1 High OG “Antique Silver” Releases December 26",
-      "source": "JustFreshKicks",
-      "source_url": "https://justfreshkicks.com/air-jordan-1-high-og-antique-silver-ix6373-005/",
-      "thumbnail": "/drops/thumbs/d51dc8a1c931.webp",
-      "published": "2026-11-27T06:22:43",
-      "relative_time": "today",
-      "score": 2.4,
-      "release_badge": "Drops Next Month"
-    },
-    {
       "id": "9ccb5b5df58f",
       "pillar": "sneakers",
       "title": "Social Status x Air Jordan 1 Low OG “Sashiko” Releases December 2026",
@@ -61,6 +49,18 @@
       "relative_time": "today",
       "score": 2.4,
       "release_badge": "Drops Next Month"
+    },
+    {
+      "id": "20559b9d39a7",
+      "pillar": "sneakers",
+      "title": "Air Jordan 4 “Bling” 136030-111 Release Date and Price",
+      "source": "JustFreshKicks",
+      "source_url": "https://justfreshkicks.com/air-jordan-4-bling-136030-111/",
+      "thumbnail": "/drops/thumbs/20559b9d39a7.webp",
+      "published": "2026-11-30T13:54:05",
+      "relative_time": "today",
+      "score": 2.0,
+      "release_badge": ""
     },
     {
       "id": "96a661d8b5f7",
@@ -96,6 +96,18 @@
       "published": "2026-11-30T12:50:28",
       "relative_time": "today",
       "score": 2.0,
+      "release_badge": ""
+    },
+    {
+      "id": "bd2072bb29f6",
+      "pillar": "hiphop",
+      "title": "Today In Hip Hop History: Rakim Released His Sophomore Solo Album ‘The Master’ 27 Years Ago",
+      "source": "The Source",
+      "source_url": "https://thesource.com/2026/11/30/today-in-hip-hop-history-rakim-released-his-sophomore-solo-album-the-master-27-years-ago/",
+      "thumbnail": "/drops/thumbs/bd2072bb29f6.jpg",
+      "published": "2026-11-30T14:29:13",
+      "relative_time": "today",
+      "score": 1.0,
       "release_badge": ""
     },
     {
@@ -183,18 +195,6 @@
       "release_badge": ""
     },
     {
-      "id": "136dea52336a",
-      "pillar": "hiphop",
-      "title": "‘GTA VI: The Album’ Makes Billboard History With No. 1 Debut",
-      "source": "The Source",
-      "source_url": "https://thesource.com/2026/11/30/gta-vi-the-album-billboard-200-no-1-debut/",
-      "thumbnail": "/drops/thumbs/136dea52336a.webp",
-      "published": "2026-11-30T07:25:55",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
       "id": "97266bfa5f8d",
       "pillar": "anime",
       "title": "Naruto movie officially casts fan-favorite actor for key role",
@@ -231,12 +231,12 @@
       "release_badge": ""
     },
     {
-      "id": "4f1802c5ccf0",
+      "id": "4007bdf237d0",
       "pillar": "anime",
-      "title": "Crunchyroll’s Biggest Rival Officially Launches New Anime Streaming Hub On December 1",
+      "title": "The 4 Most Important Sci-Fi Movies Released Since 2000 Are Officially Coming To Netflix In 3 Weeks",
       "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/netflix-new-anime-streaming-hub-crunchyroll-rival/",
-      "thumbnail": "/drops/thumbs/4f1802c5ccf0.jpg",
+      "source_url": "https://screenrant.com/rebuild-evangelion-most-important-sci-fi-movies-netflix/",
+      "thumbnail": "/drops/thumbs/4007bdf237d0.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -255,12 +255,12 @@
       "release_badge": ""
     },
     {
-      "id": "31eefa49ea90",
+      "id": "4f1802c5ccf0",
       "pillar": "anime",
-      "title": "7 Most Relaxing Isekai Anime With Wildly Overpowered Main Heroes",
+      "title": "Crunchyroll’s Biggest Rival Officially Launches New Anime Streaming Hub On December 1",
       "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/most-relaxing-isekai-anime-overpowered-hero/",
-      "thumbnail": "/drops/thumbs/31eefa49ea90.png",
+      "source_url": "https://screenrant.com/netflix-new-anime-streaming-hub-crunchyroll-rival/",
+      "thumbnail": "/drops/thumbs/4f1802c5ccf0.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -279,12 +279,12 @@
       "release_badge": ""
     },
     {
-      "id": "54587e335c23",
+      "id": "31eefa49ea90",
       "pillar": "anime",
-      "title": "Brian Tyree Henry's New Netflix Western Is 6 Episodes Of Can't Miss TV",
+      "title": "7 Most Relaxing Isekai Anime With Wildly Overpowered Main Heroes",
       "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/new-netflix-western-bass-x-machina/",
-      "thumbnail": "/drops/thumbs/54587e335c23.jpg",
+      "source_url": "https://screenrant.com/most-relaxing-isekai-anime-overpowered-hero/",
+      "thumbnail": "/drops/thumbs/31eefa49ea90.png",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -327,12 +327,12 @@
       "release_badge": ""
     },
     {
-      "id": "5ebbed39a552",
+      "id": "f6ff094e0b02",
       "pillar": "gaming",
-      "title": "GTA 6′ s Second Patch Is A Colossal Collection Of Vital Fixes",
+      "title": "Some GTA 6 Players Are Sad After Rockstar Patches Out First-Person Bug: ‘Why Would They Do That?’",
       "source": "Kotaku",
-      "source_url": "https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865",
-      "thumbnail": "/drops/thumbs/5ebbed39a552.jpg",
+      "source_url": "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904",
+      "thumbnail": "/drops/thumbs/f6ff094e0b02.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -389,7 +389,7 @@
   ],
   "homepage": [
     "959632b05ca3",
-    "d8bbe0b96cad",
+    "bd2072bb29f6",
     "d339cc582b52",
     "97266bfa5f8d",
     "e8b5354d60c3",
