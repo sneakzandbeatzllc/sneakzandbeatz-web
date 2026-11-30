@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-11-29T23:14:57+00:00",
+  "generated_utc": "2026-11-30T02:16:04+00:00",
   "items": [
     {
       "id": "959632b05ca3",
@@ -75,18 +75,6 @@
       "release_badge": ""
     },
     {
-      "id": "55dd187340e0",
-      "pillar": "sneakers",
-      "title": "Air Jordan 17 “College Blue” Releases February 19, 2027",
-      "source": "JustFreshKicks",
-      "source_url": "https://justfreshkicks.com/air-jordan-17-college-blue-ja4259-100/",
-      "thumbnail": "/drops/thumbs/55dd187340e0.webp",
-      "published": "2026-11-25T16:25:42",
-      "relative_time": "today",
-      "score": 2.0,
-      "release_badge": ""
-    },
-    {
       "id": "2a37f1669e66",
       "pillar": "sneakers",
       "title": "Michael Jordan’s 4 Best Moments in the Air Jordan 4",
@@ -94,6 +82,18 @@
       "source_url": "https://www.nicekicks.com/michael-jordans-4-best-moments-in-the-air-jordan-4/",
       "thumbnail": "/drops/thumbs/2a37f1669e66.jpg",
       "published": "2026-11-24T13:59:27",
+      "relative_time": "today",
+      "score": 2.0,
+      "release_badge": ""
+    },
+    {
+      "id": "f197567c0026",
+      "pillar": "sneakers",
+      "title": "Air Jordan 4 “Punk” Releases Fall 2027",
+      "source": "Sneakerfiles",
+      "source_url": "https://www.sneakerfiles.com/air-jordan-4-punk/",
+      "thumbnail": "/drops/thumbs/f197567c0026.jpg",
+      "published": "2026-11-20T15:33:21",
       "relative_time": "today",
       "score": 2.0,
       "release_badge": ""
@@ -195,18 +195,6 @@
       "release_badge": ""
     },
     {
-      "id": "6b565772580f",
-      "pillar": "anime",
-      "title": "Netflix Crowns New Top Anime As Dragon Ball And One Piece Lose Their Spot To New Gen Classic",
-      "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/cyberpunk-edgerunners-2-netflix-new-top-anime-beats-dragon-ball/",
-      "thumbnail": "/drops/thumbs/6b565772580f.jpg",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
       "id": "df4ff788f741",
       "pillar": "anime",
       "title": "Jujutsu Kaisen Star Drops Major Season 4 Tease, And Fans Should Get Hyped (Exclusive)",
@@ -243,18 +231,6 @@
       "release_badge": ""
     },
     {
-      "id": "fb7a3af8cf39",
-      "pillar": "anime",
-      "title": "All of One Piece’s Major Villains, Ranked",
-      "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/every-one-piece-villain-ranked-weakest-strongest/",
-      "thumbnail": "/drops/thumbs/fb7a3af8cf39.png",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
       "id": "4b8e5cc4182f",
       "pillar": "anime",
       "title": "Umineko - When They Cry Visual Novel Gets New Anime",
@@ -279,12 +255,36 @@
       "release_badge": ""
     },
     {
+      "id": "54587e335c23",
+      "pillar": "anime",
+      "title": "Brian Tyree Henry's New Netflix Western Is 6 Episodes Of Can't Miss TV",
+      "source": "ScreenRant/Anime",
+      "source_url": "https://screenrant.com/new-netflix-western-bass-x-machina/",
+      "thumbnail": "/drops/thumbs/54587e335c23.jpg",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
       "id": "7ea3d284f9f5",
       "pillar": "anime",
       "title": "Dengeki Daisy Anime's 2nd Trailer Unveils 4 New Cast, Theme Songs, January 9 Debut",
       "source": "AnimeNewsNetwork",
       "source_url": "https://www.animenewsnetwork.com/news/2026-11-29/dengeki-daisy-anime-2nd-trailer-unveils-4-new-cast-theme-songs-january-9-debut/.244290",
       "thumbnail": "/drops/thumbs/7ea3d284f9f5.jpg",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
+      "id": "65635756158f",
+      "pillar": "anime",
+      "title": "Netflix’s 7-Season Historical Fantasy Series Deliver A Masterclass In Blending Genres",
+      "source": "ScreenRant/Anime",
+      "source_url": "https://screenrant.com/netflix-historical-fantasy-inuyasha/",
+      "thumbnail": "/drops/thumbs/65635756158f.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -391,7 +391,7 @@
     "959632b05ca3",
     "9ab994e48825",
     "d339cc582b52",
-    "6b565772580f",
+    "df4ff788f741",
     "e8b5354d60c3",
     "84224bcd8b4a"
   ]
