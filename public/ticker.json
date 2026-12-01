@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-01T16:26:40+00:00",
+  "generated_utc": "2026-12-01T19:28:11+00:00",
   "source": "drops_feed_direct_scrape",
   "items": [
     {
@@ -60,6 +60,13 @@
       "article_slug": null
     },
     {
+      "title": "Today in Hip-Hop History: Afrika Bambaataa And The Soulsonic Force’s ‘Planet Rock: The Album’ turns 40 Years Old!",
+      "url": "https://thesource.com/2026/12/01/today-in-hip-hop-history-afrika-bambaataa-and-the-soulsonic-forces-planet-rock-the-album-turns-40-years-old/",
+      "pillar": "hiphop",
+      "score": 1.0,
+      "article_slug": null
+    },
+    {
       "title": "Apple Music Unveils Redesigned Replay ’26 and All-Time Listening Dashboard",
       "url": "https://thesource.com/2026/12/01/apple-music-unveils-redesigned-replay-26-and-all-time-listening-dashboard/",
       "pillar": "hiphop",
@@ -104,13 +111,6 @@
     {
       "title": "Jamie Foxx to Host 16th Annual NFL Honors Ahead of Super Bowl LXI",
       "url": "https://thesource.com/2026/12/01/jamie-foxx-hosts-2027-nfl-honors/",
-      "pillar": "hiphop",
-      "score": 1.0,
-      "article_slug": null
-    },
-    {
-      "title": "Today In Hip Hop History: Rakim Released His Sophomore Solo Album ‘The Master’ 27 Years Ago",
-      "url": "https://thesource.com/2026/11/30/today-in-hip-hop-history-rakim-released-his-sophomore-solo-album-the-master-27-years-ago/",
       "pillar": "hiphop",
       "score": 1.0,
       "article_slug": null
@@ -172,15 +172,8 @@
       "article_slug": null
     },
     {
-      "title": "News GTA 6 Drains PS5 Controller's Battery Faster Than Other Games",
-      "url": "https://www.pushsquare.com/news/2026/12/gta-6-drains-ps5-controllers-battery-faster-than-other-games",
-      "pillar": "gaming",
-      "score": 1.0,
-      "article_slug": null
-    },
-    {
-      "title": "RDR2 and old Grand Theft Auto games surge on Steam as PC players look to scratch GTA 6 itch",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2-and-old-grand-theft-auto-games-surge-on-steam-as-pc-players-look-to-scratch-gta-6-itch-while-rockstar-hopefully-works-on-a-port/",
+      "title": "Walkthrough GTA 6 Chapter 1 Walkthrough: Let us guide you through the first eight hours of the game",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/",
       "pillar": "gaming",
       "score": 1.0,
       "article_slug": null
@@ -193,27 +186,6 @@
       "article_slug": null
     },
     {
-      "title": "Worry Not GTA 6 First-Person Fans, People Have Immediately Found A New Glitch",
-      "url": "https://kotaku.com/grand-theft-auto-vi-gta6-first-person-exploit-mode-bug-patch-2001002056",
-      "pillar": "gaming",
-      "score": 1.0,
-      "article_slug": null
-    },
-    {
-      "title": "News Carly Rae Jepsen Buys a PS5 After GTA 6 Needle Drop Puts the Popstar Back in the Charts",
-      "url": "https://www.pushsquare.com/news/2026/12/carly-rae-jepsen-buys-a-ps5-after-gta-6-needle-drop-puts-the-popstar-back-in-the-charts",
-      "pillar": "gaming",
-      "score": 1.0,
-      "article_slug": null
-    },
-    {
-      "title": "Walkthrough GTA 6 Chapter 1 Walkthrough: Let us guide you through the first eight hours of the game",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/",
-      "pillar": "gaming",
-      "score": 1.0,
-      "article_slug": null
-    },
-    {
       "title": "GTA 6’s Manni L. Perez and Dylan Rourke Have Shared Their Thanks To Rockstar & The Fans",
       "url": "https://gameranx.com/updates/id/564536/article/gta-6s-manni-l-perez-and-dylan-rourke-have-shared-their-thanks-to-rockstar-the-fans/",
       "pillar": "gaming",
@@ -221,8 +193,36 @@
       "article_slug": null
     },
     {
-      "title": "The Wildest Sex Scene In GTA 6 Isn’t Between Jason And Lucia",
-      "url": "https://kotaku.com/grand-theft-auto-6-sex-scenes-jason-raina-bdsm-dominatrix-wrestle-2001001939",
+      "title": "Judge Gives Arion Kurtaj A Second Chance After Pleading Guilty To 2022 GTA 6 Hack",
+      "url": "https://gameranx.com/updates/id/564529/article/judge-gives-arion-kurtaj-a-second-chance-after-pleading-guilty-to-2022-gta-6-hack/",
+      "pillar": "gaming",
+      "score": 1.0,
+      "article_slug": null
+    },
+    {
+      "title": "GTA 6 PS5 Players Suffering Game Crashes – With Some Consoles Even Dying On Players",
+      "url": "https://gameranx.com/updates/id/564527/article/gta-6-ps5-players-suffering-game-crashes-with-some-consoles-even-dying-on-players/",
+      "pillar": "gaming",
+      "score": 1.0,
+      "article_slug": null
+    },
+    {
+      "title": "Cyberleek Is Leaking GTA 6’s XBOX Build – To Raise His Crypto To 15 Million",
+      "url": "https://gameranx.com/updates/id/564525/article/cyberleek-is-leaking-gta-6s-xbox-build-to-raise-his-crypto-to-15-million/",
+      "pillar": "gaming",
+      "score": 1.0,
+      "article_slug": null
+    },
+    {
+      "title": "This Is One Of The Most In-Depth Looks At Why Dragon Age: The Veilguard’s Development Was So Tumultuous",
+      "url": "https://kotaku.com/dragon-age-veilguard-bioware-dreadwolf-solas-development-canceled-2001001974",
+      "pillar": "gaming",
+      "score": 1.0,
+      "article_slug": null
+    },
+    {
+      "title": "Hideo Kojima \"might look like\" he's suffering making games, but he prefers it over playing them",
+      "url": "https://www.gamesradar.com/games/metal-gear-solid-creator-hideo-kojima-might-look-like-hes-suffering-making-games-but-he-prefers-it-over-playing-them-really-youll-catch-glimpses-of-me-enjoying-it/",
       "pillar": "gaming",
       "score": 1.0,
       "article_slug": null
