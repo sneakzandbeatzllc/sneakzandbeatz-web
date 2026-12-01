@@ -1,8 +1,22 @@
 {
   "schema": 2,
-  "generated_utc": "2026-11-30T21:50:54+00:00",
+  "generated_utc": "2026-12-01T00:56:49+00:00",
   "source": "drops_feed_direct_scrape",
   "items": [
+    {
+      "title": "SoleFly x Air Jordan 5 Releases December 2026",
+      "url": "https://www.sneakerfiles.com/solefly-air-jordan-5-2026/",
+      "pillar": "sneakers",
+      "score": 3.0,
+      "article_slug": null
+    },
+    {
+      "title": "Air Jordan 10 “Sacramento” Returns December 2026",
+      "url": "https://www.sneakerfiles.com/air-jordan-10-sacramento-2026/",
+      "pillar": "sneakers",
+      "score": 3.0,
+      "article_slug": null
+    },
     {
       "title": "The Air Jordan 12 “Fireside” Releases Today",
       "url": "https://www.nicekicks.com/air-jordan-12-fireside-ct8013-105-2026/",
@@ -11,22 +25,15 @@
       "article_slug": null
     },
     {
-      "title": "SoleFly x Air Jordan 5 Releases December 2026",
-      "url": "https://www.sneakerfiles.com/solefly-air-jordan-5-2026/",
-      "pillar": "sneakers",
-      "score": 2.4,
-      "article_slug": null
-    },
-    {
-      "title": "Air Jordan 10 “Sacramento” Returns December 2026",
-      "url": "https://www.sneakerfiles.com/air-jordan-10-sacramento-2026/",
-      "pillar": "sneakers",
-      "score": 2.4,
-      "article_slug": null
-    },
-    {
       "title": "Social Status x Air Jordan 1 Low OG “Sashiko” Releases December 2026",
       "url": "https://sneakerbardetroit.com/social-status-x-air-jordan-1-low-og-sashiko-iu4982-600/",
+      "pillar": "sneakers",
+      "score": 3.0,
+      "article_slug": null
+    },
+    {
+      "title": "Air Jordan 5 “Floridian” Returns January 2027",
+      "url": "https://sneakerbardetroit.com/air-jordan-5-floridian-2027/",
       "pillar": "sneakers",
       "score": 2.4,
       "article_slug": null
@@ -48,13 +55,6 @@
     {
       "title": "Air Jordan 1 Low “Aviator Green” Releases Spring 2027",
       "url": "https://justfreshkicks.com/air-jordan-1-low-aviator-green-553558-302/",
-      "pillar": "sneakers",
-      "score": 2.0,
-      "article_slug": null
-    },
-    {
-      "title": "Air Jordan 5 “Floridian” Releases January 16 for $155",
-      "url": "https://justfreshkicks.com/air-jordan-5-floridian-440892-002/",
       "pillar": "sneakers",
       "score": 2.0,
       "article_slug": null
@@ -137,8 +137,8 @@
       "article_slug": null
     },
     {
-      "title": "The 4 Most Important Sci-Fi Movies Released Since 2000 Are Officially Coming To Netflix In 3 Weeks",
-      "url": "https://screenrant.com/rebuild-evangelion-most-important-sci-fi-movies-netflix/",
+      "title": "After 30 Years, Pokémon's Anime Is Officially Changing Genres In 2027",
+      "url": "https://screenrant.com/pokemon-wild-card-anime-genre-change/",
       "pillar": "anime",
       "score": 1.0,
       "article_slug": null
@@ -151,8 +151,8 @@
       "article_slug": null
     },
     {
-      "title": "Crunchyroll’s Biggest Rival Officially Launches New Anime Streaming Hub On December 1",
-      "url": "https://screenrant.com/netflix-new-anime-streaming-hub-crunchyroll-rival/",
+      "title": "The 4 Most Important Sci-Fi Movies Released Since 2000 Are Officially Coming To Netflix In 3 Weeks",
+      "url": "https://screenrant.com/rebuild-evangelion-most-important-sci-fi-movies-netflix/",
       "pillar": "anime",
       "score": 1.0,
       "article_slug": null
@@ -165,8 +165,8 @@
       "article_slug": null
     },
     {
-      "title": "7 Most Relaxing Isekai Anime With Wildly Overpowered Main Heroes",
-      "url": "https://screenrant.com/most-relaxing-isekai-anime-overpowered-hero/",
+      "title": "Crunchyroll’s Biggest Rival Officially Launches New Anime Streaming Hub On December 1",
+      "url": "https://screenrant.com/netflix-new-anime-streaming-hub-crunchyroll-rival/",
       "pillar": "anime",
       "score": 1.0,
       "article_slug": null

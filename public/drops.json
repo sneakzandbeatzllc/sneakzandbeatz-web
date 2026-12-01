@@ -1,7 +1,31 @@
 {
   "schema": 2,
-  "generated_utc": "2026-11-30T21:50:54+00:00",
+  "generated_utc": "2026-12-01T00:56:49+00:00",
   "items": [
+    {
+      "id": "d339cc582b52",
+      "pillar": "sneakers",
+      "title": "SoleFly x Air Jordan 5 Releases December 2026",
+      "source": "Sneakerfiles",
+      "source_url": "https://www.sneakerfiles.com/solefly-air-jordan-5-2026/",
+      "thumbnail": "/drops/thumbs/d339cc582b52.jpg",
+      "published": "2026-11-29T02:41:38",
+      "relative_time": "today",
+      "score": 3.0,
+      "release_badge": "Drops This Month"
+    },
+    {
+      "id": "e8b5354d60c3",
+      "pillar": "sneakers",
+      "title": "Air Jordan 10 “Sacramento” Returns December 2026",
+      "source": "Sneakerfiles",
+      "source_url": "https://www.sneakerfiles.com/air-jordan-10-sacramento-2026/",
+      "thumbnail": "/drops/thumbs/e8b5354d60c3.jpg",
+      "published": "2026-11-29T02:25:57",
+      "relative_time": "today",
+      "score": 3.0,
+      "release_badge": "Drops This Month"
+    },
     {
       "id": "959632b05ca3",
       "pillar": "sneakers",
@@ -15,36 +39,24 @@
       "release_badge": "Drops This Week"
     },
     {
-      "id": "d339cc582b52",
-      "pillar": "sneakers",
-      "title": "SoleFly x Air Jordan 5 Releases December 2026",
-      "source": "Sneakerfiles",
-      "source_url": "https://www.sneakerfiles.com/solefly-air-jordan-5-2026/",
-      "thumbnail": "/drops/thumbs/d339cc582b52.jpg",
-      "published": "2026-11-29T02:41:38",
-      "relative_time": "today",
-      "score": 2.4,
-      "release_badge": "Drops Next Month"
-    },
-    {
-      "id": "e8b5354d60c3",
-      "pillar": "sneakers",
-      "title": "Air Jordan 10 “Sacramento” Returns December 2026",
-      "source": "Sneakerfiles",
-      "source_url": "https://www.sneakerfiles.com/air-jordan-10-sacramento-2026/",
-      "thumbnail": "/drops/thumbs/e8b5354d60c3.jpg",
-      "published": "2026-11-29T02:25:57",
-      "relative_time": "today",
-      "score": 2.4,
-      "release_badge": "Drops Next Month"
-    },
-    {
       "id": "9ccb5b5df58f",
       "pillar": "sneakers",
       "title": "Social Status x Air Jordan 1 Low OG “Sashiko” Releases December 2026",
       "source": "SneakerBarDetroit",
       "source_url": "https://sneakerbardetroit.com/social-status-x-air-jordan-1-low-og-sashiko-iu4982-600/",
       "thumbnail": "/drops/thumbs/9ccb5b5df58f.webp",
+      "published": "",
+      "relative_time": "today",
+      "score": 3.0,
+      "release_badge": "Drops This Month"
+    },
+    {
+      "id": "c5cf9754abee",
+      "pillar": "sneakers",
+      "title": "Air Jordan 5 “Floridian” Returns January 2027",
+      "source": "SneakerBarDetroit",
+      "source_url": "https://sneakerbardetroit.com/air-jordan-5-floridian-2027/",
+      "thumbnail": "/drops/thumbs/c5cf9754abee.webp",
       "published": "",
       "relative_time": "today",
       "score": 2.4,
@@ -82,18 +94,6 @@
       "source_url": "https://justfreshkicks.com/air-jordan-1-low-aviator-green-553558-302/",
       "thumbnail": "/drops/thumbs/5e2b07ceb5bc.webp",
       "published": "2026-11-30T12:52:58",
-      "relative_time": "today",
-      "score": 2.0,
-      "release_badge": ""
-    },
-    {
-      "id": "11e644113012",
-      "pillar": "sneakers",
-      "title": "Air Jordan 5 “Floridian” Releases January 16 for $155",
-      "source": "JustFreshKicks",
-      "source_url": "https://justfreshkicks.com/air-jordan-5-floridian-440892-002/",
-      "thumbnail": "/drops/thumbs/11e644113012.webp",
-      "published": "2026-11-30T12:50:28",
       "relative_time": "today",
       "score": 2.0,
       "release_badge": ""
@@ -231,12 +231,12 @@
       "release_badge": ""
     },
     {
-      "id": "4007bdf237d0",
+      "id": "4ca03fec2b6b",
       "pillar": "anime",
-      "title": "The 4 Most Important Sci-Fi Movies Released Since 2000 Are Officially Coming To Netflix In 3 Weeks",
+      "title": "After 30 Years, Pokémon's Anime Is Officially Changing Genres In 2027",
       "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/rebuild-evangelion-most-important-sci-fi-movies-netflix/",
-      "thumbnail": "/drops/thumbs/4007bdf237d0.jpg",
+      "source_url": "https://screenrant.com/pokemon-wild-card-anime-genre-change/",
+      "thumbnail": "/drops/thumbs/4ca03fec2b6b.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -255,12 +255,12 @@
       "release_badge": ""
     },
     {
-      "id": "4f1802c5ccf0",
+      "id": "4007bdf237d0",
       "pillar": "anime",
-      "title": "Crunchyroll’s Biggest Rival Officially Launches New Anime Streaming Hub On December 1",
+      "title": "The 4 Most Important Sci-Fi Movies Released Since 2000 Are Officially Coming To Netflix In 3 Weeks",
       "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/netflix-new-anime-streaming-hub-crunchyroll-rival/",
-      "thumbnail": "/drops/thumbs/4f1802c5ccf0.jpg",
+      "source_url": "https://screenrant.com/rebuild-evangelion-most-important-sci-fi-movies-netflix/",
+      "thumbnail": "/drops/thumbs/4007bdf237d0.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -279,12 +279,12 @@
       "release_badge": ""
     },
     {
-      "id": "31eefa49ea90",
+      "id": "4f1802c5ccf0",
       "pillar": "anime",
-      "title": "7 Most Relaxing Isekai Anime With Wildly Overpowered Main Heroes",
+      "title": "Crunchyroll’s Biggest Rival Officially Launches New Anime Streaming Hub On December 1",
       "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/most-relaxing-isekai-anime-overpowered-hero/",
-      "thumbnail": "/drops/thumbs/31eefa49ea90.png",
+      "source_url": "https://screenrant.com/netflix-new-anime-streaming-hub-crunchyroll-rival/",
+      "thumbnail": "/drops/thumbs/4f1802c5ccf0.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -388,11 +388,11 @@
     }
   ],
   "homepage": [
-    "959632b05ca3",
-    "bd2072bb29f6",
     "d339cc582b52",
-    "97266bfa5f8d",
+    "bd2072bb29f6",
     "e8b5354d60c3",
+    "97266bfa5f8d",
+    "959632b05ca3",
     "c600b75c0a37"
   ]
 }
