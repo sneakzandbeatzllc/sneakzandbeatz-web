@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-01T22:29:57+00:00",
+  "generated_utc": "2026-12-02T01:35:57+00:00",
   "source": "drops_feed_direct_scrape",
   "items": [
     {
@@ -32,6 +32,13 @@
       "article_slug": null
     },
     {
+      "title": "Air Jordan 4 Sizing Guide: Do Jordan 4s Fit True to Size?",
+      "url": "https://justfreshkicks.com/air-jordan-4-sizing-guide/",
+      "pillar": "sneakers",
+      "score": 2.0,
+      "article_slug": null
+    },
+    {
       "title": "Air Jordan 4 “Georgetown” Releases February 2027",
       "url": "https://www.sneakerfiles.com/air-jordan-4-georgetown-2027/",
       "pillar": "sneakers",
@@ -48,13 +55,6 @@
     {
       "title": "Air Jordan 17 “College Blue” Returns with Briefcase in February 2027",
       "url": "https://www.sneakerfiles.com/air-jordan-17-college-blue-2027/",
-      "pillar": "sneakers",
-      "score": 2.0,
-      "article_slug": null
-    },
-    {
-      "title": "Air Jordan 14 “Last Shot” Returns in 2027",
-      "url": "https://justfreshkicks.com/air-jordan-14-last-shot-2027/",
       "pillar": "sneakers",
       "score": 2.0,
       "article_slug": null
@@ -172,6 +172,13 @@
       "article_slug": null
     },
     {
+      "title": "News GTA 6 Graphics 'Downgrade' Put to the Test After Patch",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch",
+      "pillar": "gaming",
+      "score": 1.0,
+      "article_slug": null
+    },
+    {
       "title": "Walkthrough GTA 6 Chapter 1 Walkthrough: Let us guide you through the first eight hours of the game",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/",
       "pillar": "gaming",
@@ -216,13 +223,6 @@
     {
       "title": "This Is One Of The Most In-Depth Looks At Why Dragon Age: The Veilguard’s Development Was So Tumultuous",
       "url": "https://kotaku.com/dragon-age-veilguard-bioware-dreadwolf-solas-development-canceled-2001001974",
-      "pillar": "gaming",
-      "score": 1.0,
-      "article_slug": null
-    },
-    {
-      "title": "Hideo Kojima \"might look like\" he's suffering making games, but he prefers it over playing them",
-      "url": "https://www.gamesradar.com/games/metal-gear-solid-creator-hideo-kojima-might-look-like-hes-suffering-making-games-but-he-prefers-it-over-playing-them-really-youll-catch-glimpses-of-me-enjoying-it/",
       "pillar": "gaming",
       "score": 1.0,
       "article_slug": null

@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-01T22:29:57+00:00",
+  "generated_utc": "2026-12-02T01:35:57+00:00",
   "items": [
     {
       "id": "a04c5c294aa2",
@@ -51,6 +51,18 @@
       "release_badge": "Drops Next Month"
     },
     {
+      "id": "5ee11702a091",
+      "pillar": "sneakers",
+      "title": "Air Jordan 4 Sizing Guide: Do Jordan 4s Fit True to Size?",
+      "source": "JustFreshKicks",
+      "source_url": "https://justfreshkicks.com/air-jordan-4-sizing-guide/",
+      "thumbnail": "/drops/thumbs/5ee11702a091.jpg",
+      "published": "2026-12-01T20:32:14",
+      "relative_time": "today",
+      "score": 2.0,
+      "release_badge": ""
+    },
+    {
       "id": "0abfaadb2746",
       "pillar": "sneakers",
       "title": "Air Jordan 4 “Georgetown” Releases February 2027",
@@ -82,18 +94,6 @@
       "source_url": "https://www.sneakerfiles.com/air-jordan-17-college-blue-2027/",
       "thumbnail": "/drops/thumbs/76fa27931ba0.jpg",
       "published": "2026-11-30T23:21:11",
-      "relative_time": "today",
-      "score": 2.0,
-      "release_badge": ""
-    },
-    {
-      "id": "123c4ba0a6ab",
-      "pillar": "sneakers",
-      "title": "Air Jordan 14 “Last Shot” Returns in 2027",
-      "source": "JustFreshKicks",
-      "source_url": "https://justfreshkicks.com/air-jordan-14-last-shot-2027/",
-      "thumbnail": "/drops/thumbs/123c4ba0a6ab.jpg",
-      "published": "2026-11-30T20:27:04",
       "relative_time": "today",
       "score": 2.0,
       "release_badge": ""
@@ -291,6 +291,18 @@
       "release_badge": ""
     },
     {
+      "id": "66adb220de19",
+      "pillar": "gaming",
+      "title": "News GTA 6 Graphics 'Downgrade' Put to the Test After Patch",
+      "source": "PushSquare",
+      "source_url": "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch",
+      "thumbnail": "/drops/thumbs/66adb220de19.jpg",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
       "id": "b8b28ad279ab",
       "pillar": "gaming",
       "title": "Walkthrough GTA 6 Chapter 1 Walkthrough: Let us guide you through the first eight hours of the game",
@@ -373,18 +385,6 @@
       "relative_time": "today",
       "score": 1.0,
       "release_badge": ""
-    },
-    {
-      "id": "f2217d4647bf",
-      "pillar": "gaming",
-      "title": "Hideo Kojima \"might look like\" he's suffering making games, but he prefers it over playing them",
-      "source": "GamesRadar",
-      "source_url": "https://www.gamesradar.com/games/metal-gear-solid-creator-hideo-kojima-might-look-like-hes-suffering-making-games-but-he-prefers-it-over-playing-them-really-youll-catch-glimpses-of-me-enjoying-it/",
-      "thumbnail": "/drops/thumbs/f2217d4647bf.jpg",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
     }
   ],
   "homepage": [
@@ -393,6 +393,6 @@
     "959632b05ca3",
     "97266bfa5f8d",
     "9ccb5b5df58f",
-    "b8b28ad279ab"
+    "66adb220de19"
   ]
 }
