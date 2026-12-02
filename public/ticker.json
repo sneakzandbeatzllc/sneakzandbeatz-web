@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-02T04:39:04+00:00",
+  "generated_utc": "2026-12-02T07:41:26+00:00",
   "source": "drops_feed_direct_scrape",
   "items": [
     {
@@ -32,13 +32,6 @@
       "article_slug": null
     },
     {
-      "title": "Air Jordan 4 Sizing Guide: Do Jordan 4s Fit True to Size?",
-      "url": "https://justfreshkicks.com/air-jordan-4-sizing-guide/",
-      "pillar": "sneakers",
-      "score": 2.0,
-      "article_slug": null
-    },
-    {
       "title": "Air Jordan 4 “Georgetown” Releases February 2027",
       "url": "https://www.sneakerfiles.com/air-jordan-4-georgetown-2027/",
       "pillar": "sneakers",
@@ -55,6 +48,13 @@
     {
       "title": "Air Jordan 17 “College Blue” Returns with Briefcase in February 2027",
       "url": "https://www.sneakerfiles.com/air-jordan-17-college-blue-2027/",
+      "pillar": "sneakers",
+      "score": 2.0,
+      "article_slug": null
+    },
+    {
+      "title": "From Ye to MJ to DA: Three Untold Air Jordan 4 Stories",
+      "url": "https://www.nicekicks.com/from-ye-to-mj-to-da-three-untold-air-jordan-4-stories/",
       "pillar": "sneakers",
       "score": 2.0,
       "article_slug": null
@@ -123,8 +123,8 @@
       "article_slug": null
     },
     {
-      "title": "Masaaki Yuasa's Anime Sketchbook Gets English Release on January 5",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-01/masaaki-yuasa-anime-sketchbook-gets-english-release-on-january-5/.244380",
+      "title": "Living It Up in Another World Until I Get Bored Anime's New Video Unveils Cast & Staff, January 7 Debut",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-02/living-it-up-in-another-world-until-i-get-bored-anime-new-video-unveils-cast-and-staff-january-7-/.244390",
       "pillar": "anime",
       "score": 1.0,
       "article_slug": null
@@ -137,8 +137,8 @@
       "article_slug": null
     },
     {
-      "title": "Shinkalion Franchise Gets Shinkalion Trads Net Anime",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-01/shinkalion-franchise-gets-shinkalion-trads-net-anime/.244384",
+      "title": "Blue Box Manga Gets Live-Action Film in Winter 2027",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-02/blue-box-manga-gets-live-action-film-in-winter-2027/.244389",
       "pillar": "anime",
       "score": 1.0,
       "article_slug": null
@@ -158,8 +158,8 @@
       "article_slug": null
     },
     {
-      "title": "Miracle Girls Manga Creator Nami Akimoto Dies at 58",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-01/miracle-girls-manga-creator-nami-akimoto-dies-at-58/.244369",
+      "title": "Masaaki Yuasa's Anime Sketchbook Gets English Release on January 5",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-01/masaaki-yuasa-anime-sketchbook-gets-english-release-on-january-5/.244380",
       "pillar": "anime",
       "score": 1.0,
       "article_slug": null
@@ -193,8 +193,22 @@
       "article_slug": null
     },
     {
+      "title": "News GTA 6 Drains PS5 Controller's Battery Faster Than Other Games",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6-drains-ps5-controllers-battery-faster-than-other-games",
+      "pillar": "gaming",
+      "score": 1.0,
+      "article_slug": null
+    },
+    {
       "title": "GTA 6’s Manni L. Perez and Dylan Rourke Have Shared Their Thanks To Rockstar & The Fans",
       "url": "https://gameranx.com/updates/id/564536/article/gta-6s-manni-l-perez-and-dylan-rourke-have-shared-their-thanks-to-rockstar-the-fans/",
+      "pillar": "gaming",
+      "score": 1.0,
+      "article_slug": null
+    },
+    {
+      "title": "News Carly Rae Jepsen Buys a PS5 After GTA 6 Needle Drop Puts the Popstar Back in the Charts",
+      "url": "https://www.pushsquare.com/news/2026/12/carly-rae-jepsen-buys-a-ps5-after-gta-6-needle-drop-puts-the-popstar-back-in-the-charts",
       "pillar": "gaming",
       "score": 1.0,
       "article_slug": null
@@ -209,20 +223,6 @@
     {
       "title": "GTA 6 PS5 Players Suffering Game Crashes – With Some Consoles Even Dying On Players",
       "url": "https://gameranx.com/updates/id/564527/article/gta-6-ps5-players-suffering-game-crashes-with-some-consoles-even-dying-on-players/",
-      "pillar": "gaming",
-      "score": 1.0,
-      "article_slug": null
-    },
-    {
-      "title": "Cyberleek Is Leaking GTA 6’s XBOX Build – To Raise His Crypto To 15 Million",
-      "url": "https://gameranx.com/updates/id/564525/article/cyberleek-is-leaking-gta-6s-xbox-build-to-raise-his-crypto-to-15-million/",
-      "pillar": "gaming",
-      "score": 1.0,
-      "article_slug": null
-    },
-    {
-      "title": "This Is One Of The Most In-Depth Looks At Why Dragon Age: The Veilguard’s Development Was So Tumultuous",
-      "url": "https://kotaku.com/dragon-age-veilguard-bioware-dreadwolf-solas-development-canceled-2001001974",
       "pillar": "gaming",
       "score": 1.0,
       "article_slug": null
