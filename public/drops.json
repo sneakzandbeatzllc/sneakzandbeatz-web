@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-03T14:52:41+00:00",
+  "generated_utc": "2026-12-03T18:06:07+00:00",
   "items": [
     {
       "id": "a04c5c294aa2",
@@ -25,18 +25,6 @@
       "relative_time": "today",
       "score": 3.0,
       "release_badge": "Drops This Week"
-    },
-    {
-      "id": "9ccb5b5df58f",
-      "pillar": "sneakers",
-      "title": "Social Status x Air Jordan 1 Low OG “Sashiko” Releases December 2026",
-      "source": "SneakerBarDetroit",
-      "source_url": "https://sneakerbardetroit.com/social-status-x-air-jordan-1-low-og-sashiko-iu4982-600/",
-      "thumbnail": "/drops/thumbs/9ccb5b5df58f.webp",
-      "published": "",
-      "relative_time": "today",
-      "score": 3.0,
-      "release_badge": "Drops This Month"
     },
     {
       "id": "b93ad2a4614e",
@@ -94,6 +82,18 @@
       "source_url": "https://justfreshkicks.com/air-jordan-4-sizing-guide/",
       "thumbnail": "/drops/thumbs/5ee11702a091.jpg",
       "published": "2026-12-01T20:32:14",
+      "relative_time": "today",
+      "score": 2.0,
+      "release_badge": ""
+    },
+    {
+      "id": "0abfaadb2746",
+      "pillar": "sneakers",
+      "title": "Air Jordan 4 “Georgetown” Releases February 2027",
+      "source": "Sneakerfiles",
+      "source_url": "https://www.sneakerfiles.com/air-jordan-4-georgetown-2027/",
+      "thumbnail": "/drops/thumbs/0abfaadb2746.jpg",
+      "published": "2026-11-30T23:51:50",
       "relative_time": "today",
       "score": 2.0,
       "release_badge": ""
@@ -195,6 +195,30 @@
       "release_badge": ""
     },
     {
+      "id": "26ee8f804397",
+      "pillar": "anime",
+      "title": "MAPPA Is Quietly Dropping One Final Attack On Titan Project In 7 Days",
+      "source": "ScreenRant/Anime",
+      "source_url": "https://screenrant.com/mappa-attack-on-titan-3-last-anime-project/",
+      "thumbnail": "/drops/thumbs/26ee8f804397.jpg",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
+      "id": "c6eab97cbf12",
+      "pillar": "anime",
+      "title": "Keiko Nishi's Sayonara Gohan Manga Ends with 3rd Volume",
+      "source": "AnimeNewsNetwork",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-12-03/keiko-nishi-sayonara-gohan-manga-ends-with-3rd-volume/.244360",
+      "thumbnail": "/drops/thumbs/c6eab97cbf12.jpg",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
       "id": "58566668800c",
       "pillar": "anime",
       "title": "Dragon Ball Super: Beerus Announces Big Delay",
@@ -243,24 +267,12 @@
       "release_badge": ""
     },
     {
-      "id": "e073232eec48",
+      "id": "db9d1ca658d4",
       "pillar": "anime",
-      "title": "Tsugumi Project Anime Reveals More Cast, Main Staff, January 7 Debut in Video",
+      "title": "Matcha Made in Heaven Manga Resumes Serialization on December 28",
       "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-12-03/tsugumi-project-anime-reveals-more-cast-main-staff-january-7-debut-in-video/.244439",
-      "thumbnail": "/drops/thumbs/e073232eec48.jpg",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
-      "id": "ab438df7b742",
-      "pillar": "anime",
-      "title": "Kusunoki's Flunking Her High School Glow-Up TV Anime Reveals 2 More Cast Members, April 2027 Debut",
-      "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-12-03/kusunoki-flunking-her-high-school-glow-up-tv-anime-reveals-2-more-cast-members-april-2027-debut/.244438",
-      "thumbnail": "/drops/thumbs/ab438df7b742.webp",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-12-03/matcha-made-in-heaven-manga-resumes-serialization-on-december-28/.244359",
+      "thumbnail": "/drops/thumbs/db9d1ca658d4.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -279,36 +291,12 @@
       "release_badge": ""
     },
     {
-      "id": "f4c53b74f81e",
-      "pillar": "anime",
-      "title": "I Was Exiled as a Villainess! TV Anime Unveils Main Cast & Staff, 2027 Debut",
-      "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-12-03/i-was-exiled-as-a-villainess-tv-anime-unveils-main-cast-and-staff-2027-debut/.244437",
-      "thumbnail": "/drops/thumbs/f4c53b74f81e.jpg",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
-      "id": "0d77d244dd0f",
+      "id": "b13dc85722b9",
       "pillar": "gaming",
-      "title": "News GTA 6's Ridiculous Soundtrack Cost $16 Million to License",
-      "source": "PushSquare",
-      "source_url": "https://www.pushsquare.com/news/2026/12/gta-6s-ridiculous-soundtrack-cost-usd16-million-to-license",
-      "thumbnail": "/drops/thumbs/0d77d244dd0f.jpg",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
-      "id": "818e5083761c",
-      "pillar": "gaming",
-      "title": "GTA 6 PC \"commercial release\" mentioned by Take-Two as it takes down over 7,000 unofficial projects",
+      "title": "GTA 6 I learned to love GTA 6's Criminal Profile system after staining my car with blood in a brutal fight",
       "source": "GamesRadar",
-      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
-      "thumbnail": "/drops/thumbs/818e5083761c.jpg",
+      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/after-staining-my-car-with-blood-ive-realized-gta-6s-shifting-criminal-profile-helps-shape-my-story-rather-than-being-a-punishment/",
+      "thumbnail": "/drops/thumbs/b13dc85722b9.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -321,18 +309,6 @@
       "source": "Gameranx",
       "source_url": "https://gameranx.com/updates/id/564538/article/gta-6-has-the-first-video-game-soundtrack-which-hits-the-billboard-top-200-ever/",
       "thumbnail": "/drops/thumbs/29869888e6f5.jpg",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
-      "id": "94fb304926a8",
-      "pillar": "gaming",
-      "title": "News GTA 6 Had a Profound Impact on Other AAA PS5 Games",
-      "source": "PushSquare",
-      "source_url": "https://www.pushsquare.com/news/2026/12/gta-6-had-a-profound-impact-on-other-aaa-ps5-games",
-      "thumbnail": "/drops/thumbs/94fb304926a8.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -375,6 +351,30 @@
       "release_badge": ""
     },
     {
+      "id": "d1cbda0a85f0",
+      "pillar": "gaming",
+      "title": "Rumour Elden Ring Dev FromSoftware Set to Unveil Ambitious New Project at The Game Awards",
+      "source": "PushSquare",
+      "source_url": "https://www.pushsquare.com/news/2026/12/rumour-elden-ring-dev-fromsoftware-set-to-unveil-ambitious-new-project-at-the-game-awards",
+      "thumbnail": "/drops/thumbs/d1cbda0a85f0.jpg",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
+      "id": "eec7d38c1ea3",
+      "pillar": "gaming",
+      "title": "News The Witcher 4 Teased for The Game Awards Next Week",
+      "source": "PushSquare",
+      "source_url": "https://www.pushsquare.com/news/2026/12/the-witcher-4-teased-for-the-game-awards-next-week",
+      "thumbnail": "/drops/thumbs/eec7d38c1ea3.jpg",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
       "id": "8a6620d3c270",
       "pillar": "gaming",
       "title": "CDPR Reassures The Witcher 4 Fans The Game Is Coming To PS5, Xbox, and PC At The Same Time",
@@ -391,8 +391,8 @@
     "a04c5c294aa2",
     "0b72476a239f",
     "959632b05ca3",
-    "58566668800c",
-    "9ccb5b5df58f",
-    "0d77d244dd0f"
+    "26ee8f804397",
+    "b93ad2a4614e",
+    "b13dc85722b9"
   ]
 }
