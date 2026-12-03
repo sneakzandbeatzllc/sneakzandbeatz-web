@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-03T18:06:07+00:00",
+  "generated_utc": "2026-12-03T21:21:55+00:00",
   "items": [
     {
       "id": "a04c5c294aa2",
@@ -99,6 +99,18 @@
       "release_badge": ""
     },
     {
+      "id": "25a5b160f56f",
+      "pillar": "hiphop",
+      "title": "Jodeci Celebrates 35 Years of Forever My Lady With 35-City Tour",
+      "source": "The Source",
+      "source_url": "https://thesource.com/2026/12/03/jodeci-celebrates-35-years-of-forever-my-lady-with-35-city-tour/",
+      "thumbnail": "/drops/thumbs/25a5b160f56f.webp",
+      "published": "2026-12-03T14:12:39",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
       "id": "0b72476a239f",
       "pillar": "hiphop",
       "title": "Houston Rapper Sauce Walka Arrested In Texas, Placed On Federal Hold By U.S. Marshals",
@@ -183,18 +195,6 @@
       "release_badge": ""
     },
     {
-      "id": "01a216852124",
-      "pillar": "hiphop",
-      "title": "Cardi B Confirms She’s Single and Buys Herself Something When She’s Horny",
-      "source": "The Source",
-      "source_url": "https://thesource.com/2026/12/03/cardi-b-confirms-shes-single-and-buys-herself-something-when-shes-horny/",
-      "thumbnail": "/drops/thumbs/01a216852124.jpg",
-      "published": "2026-12-03T02:42:00",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
       "id": "26ee8f804397",
       "pillar": "anime",
       "title": "MAPPA Is Quietly Dropping One Final Attack On Titan Project In 7 Days",
@@ -219,12 +219,12 @@
       "release_badge": ""
     },
     {
-      "id": "58566668800c",
+      "id": "056f8543ee17",
       "pillar": "anime",
-      "title": "Dragon Ball Super: Beerus Announces Big Delay",
+      "title": "Dragon Ball Super: Beerus Episode 9 Release Date & Time",
       "source": "ScreenRant/Anime",
-      "source_url": "https://screenrant.com/dragon-ball-super-beerus-episode-13-delay/",
-      "thumbnail": "/drops/thumbs/58566668800c.jpg",
+      "source_url": "https://screenrant.com/dragon-ball-super-beerus-episode-9-release-date-time/",
+      "thumbnail": "/drops/thumbs/056f8543ee17.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -267,12 +267,12 @@
       "release_badge": ""
     },
     {
-      "id": "db9d1ca658d4",
+      "id": "4bcab5103f60",
       "pillar": "anime",
-      "title": "Matcha Made in Heaven Manga Resumes Serialization on December 28",
+      "title": "Firefly Wedding's Oreco Tachibana's New Manga Launches in December",
       "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-12-03/matcha-made-in-heaven-manga-resumes-serialization-on-december-28/.244359",
-      "thumbnail": "/drops/thumbs/db9d1ca658d4.jpg",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-12-03/firefly-wedding-oreco-tachibana-new-manga-launches-in-december/.244422",
+      "thumbnail": "/drops/thumbs/4bcab5103f60.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -389,7 +389,7 @@
   ],
   "homepage": [
     "a04c5c294aa2",
-    "0b72476a239f",
+    "25a5b160f56f",
     "959632b05ca3",
     "26ee8f804397",
     "b93ad2a4614e",
