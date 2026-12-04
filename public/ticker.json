@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-03T21:21:55+00:00",
+  "generated_utc": "2026-12-04T00:36:13+00:00",
   "source": "drops_feed_direct_scrape",
   "items": [
     {
@@ -123,13 +123,6 @@
       "article_slug": null
     },
     {
-      "title": "Keiko Nishi's Sayonara Gohan Manga Ends with 3rd Volume",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-03/keiko-nishi-sayonara-gohan-manga-ends-with-3rd-volume/.244360",
-      "pillar": "anime",
-      "score": 1.0,
-      "article_slug": null
-    },
-    {
       "title": "Dragon Ball Super: Beerus Episode 9 Release Date & Time",
       "url": "https://screenrant.com/dragon-ball-super-beerus-episode-9-release-date-time/",
       "pillar": "anime",
@@ -153,6 +146,13 @@
     {
       "title": "Netflix Unveils First The One Piece Trailer With Release Date, And It Is Glorious",
       "url": "https://screenrant.com/netflix-the-one-piece-release-date-trailer/",
+      "pillar": "anime",
+      "score": 1.0,
+      "article_slug": null
+    },
+    {
+      "title": "Doom Breaker Action Fantasy Webtoon Gets Anime in 2027",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435",
       "pillar": "anime",
       "score": 1.0,
       "article_slug": null
@@ -214,15 +214,15 @@
       "article_slug": null
     },
     {
-      "title": "News The Witcher 4 Teased for The Game Awards Next Week",
-      "url": "https://www.pushsquare.com/news/2026/12/the-witcher-4-teased-for-the-game-awards-next-week",
+      "title": "CDPR Reassures The Witcher 4 Fans The Game Is Coming To PS5, Xbox, and PC At The Same Time",
+      "url": "https://gameranx.com/updates/id/564534/article/cdpr-reassures-the-witcher-4-fans-the-game-is-coming-to-ps5-xbox-and-pc-at-the-same-time/",
       "pillar": "gaming",
       "score": 1.0,
       "article_slug": null
     },
     {
-      "title": "CDPR Reassures The Witcher 4 Fans The Game Is Coming To PS5, Xbox, and PC At The Same Time",
-      "url": "https://gameranx.com/updates/id/564534/article/cdpr-reassures-the-witcher-4-fans-the-game-is-coming-to-ps5-xbox-and-pc-at-the-same-time/",
+      "title": "News Guilty Gear Strive's Next Guest Character Must Be a Big Deal, Because It's a Game Awards Reveal",
+      "url": "https://www.pushsquare.com/news/2026/12/guilty-gear-strives-next-guest-character-must-be-a-big-deal-because-its-a-game-awards-reveal",
       "pillar": "gaming",
       "score": 1.0,
       "article_slug": null

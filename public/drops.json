@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-03T21:21:55+00:00",
+  "generated_utc": "2026-12-04T00:36:13+00:00",
   "items": [
     {
       "id": "a04c5c294aa2",
@@ -207,18 +207,6 @@
       "release_badge": ""
     },
     {
-      "id": "c6eab97cbf12",
-      "pillar": "anime",
-      "title": "Keiko Nishi's Sayonara Gohan Manga Ends with 3rd Volume",
-      "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-12-03/keiko-nishi-sayonara-gohan-manga-ends-with-3rd-volume/.244360",
-      "thumbnail": "/drops/thumbs/c6eab97cbf12.jpg",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
       "id": "056f8543ee17",
       "pillar": "anime",
       "title": "Dragon Ball Super: Beerus Episode 9 Release Date & Time",
@@ -261,6 +249,18 @@
       "source": "ScreenRant/Anime",
       "source_url": "https://screenrant.com/netflix-the-one-piece-release-date-trailer/",
       "thumbnail": "/drops/thumbs/75492b1cb3b5.jpg",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
+      "id": "5aaec5401355",
+      "pillar": "anime",
+      "title": "Doom Breaker Action Fantasy Webtoon Gets Anime in 2027",
+      "source": "AnimeNewsNetwork",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435",
+      "thumbnail": "/drops/thumbs/5aaec5401355.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -363,24 +363,24 @@
       "release_badge": ""
     },
     {
-      "id": "eec7d38c1ea3",
-      "pillar": "gaming",
-      "title": "News The Witcher 4 Teased for The Game Awards Next Week",
-      "source": "PushSquare",
-      "source_url": "https://www.pushsquare.com/news/2026/12/the-witcher-4-teased-for-the-game-awards-next-week",
-      "thumbnail": "/drops/thumbs/eec7d38c1ea3.jpg",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
       "id": "8a6620d3c270",
       "pillar": "gaming",
       "title": "CDPR Reassures The Witcher 4 Fans The Game Is Coming To PS5, Xbox, and PC At The Same Time",
       "source": "Gameranx",
       "source_url": "https://gameranx.com/updates/id/564534/article/cdpr-reassures-the-witcher-4-fans-the-game-is-coming-to-ps5-xbox-and-pc-at-the-same-time/",
       "thumbnail": null,
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
+      "id": "7cfc9c029874",
+      "pillar": "gaming",
+      "title": "News Guilty Gear Strive's Next Guest Character Must Be a Big Deal, Because It's a Game Awards Reveal",
+      "source": "PushSquare",
+      "source_url": "https://www.pushsquare.com/news/2026/12/guilty-gear-strives-next-guest-character-must-be-a-big-deal-because-its-a-game-awards-reveal",
+      "thumbnail": "/drops/thumbs/7cfc9c029874.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
