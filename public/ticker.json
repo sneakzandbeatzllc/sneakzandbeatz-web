@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-04T00:36:13+00:00",
+  "generated_utc": "2026-12-04T03:44:25+00:00",
   "source": "drops_feed_direct_scrape",
   "items": [
     {
@@ -151,15 +151,15 @@
       "article_slug": null
     },
     {
-      "title": "Doom Breaker Action Fantasy Webtoon Gets Anime in 2027",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435",
+      "title": "Izumi Takemoto's Kuru Hi mo Neko Meewaku Manga Gets TV Anime Next Spring",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-03/izumi-takemoto-kuru-hi-mo-neko-meewaku-manga-gets-tv-anime-next-spring/.244449",
       "pillar": "anime",
       "score": 1.0,
       "article_slug": null
     },
     {
-      "title": "Firefly Wedding's Oreco Tachibana's New Manga Launches in December",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-03/firefly-wedding-oreco-tachibana-new-manga-launches-in-december/.244422",
+      "title": "Doom Breaker Action Fantasy Webtoon Gets Anime in 2027",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435",
       "pillar": "anime",
       "score": 1.0,
       "article_slug": null
@@ -207,13 +207,6 @@
       "article_slug": null
     },
     {
-      "title": "Rumour Elden Ring Dev FromSoftware Set to Unveil Ambitious New Project at The Game Awards",
-      "url": "https://www.pushsquare.com/news/2026/12/rumour-elden-ring-dev-fromsoftware-set-to-unveil-ambitious-new-project-at-the-game-awards",
-      "pillar": "gaming",
-      "score": 1.0,
-      "article_slug": null
-    },
-    {
       "title": "CDPR Reassures The Witcher 4 Fans The Game Is Coming To PS5, Xbox, and PC At The Same Time",
       "url": "https://gameranx.com/updates/id/564534/article/cdpr-reassures-the-witcher-4-fans-the-game-is-coming-to-ps5-xbox-and-pc-at-the-same-time/",
       "pillar": "gaming",
@@ -223,6 +216,13 @@
     {
       "title": "News Guilty Gear Strive's Next Guest Character Must Be a Big Deal, Because It's a Game Awards Reveal",
       "url": "https://www.pushsquare.com/news/2026/12/guilty-gear-strives-next-guest-character-must-be-a-big-deal-because-its-a-game-awards-reveal",
+      "pillar": "gaming",
+      "score": 1.0,
+      "article_slug": null
+    },
+    {
+      "title": "News New Halo Developer Announced as Methodical Games, Under Activision",
+      "url": "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision",
       "pillar": "gaming",
       "score": 1.0,
       "article_slug": null
