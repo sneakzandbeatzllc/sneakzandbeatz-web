@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-04T19:51:44+00:00",
+  "generated_utc": "2026-12-04T22:53:07+00:00",
   "items": [
     {
       "id": "a04c5c294aa2",
@@ -25,6 +25,18 @@
       "relative_time": "today",
       "score": 3.0,
       "release_badge": "Drops This Week"
+    },
+    {
+      "id": "6067acfdc66e",
+      "pillar": "sneakers",
+      "title": "Air Jordan 1 Low MM “Sail” Releases in January 2027",
+      "source": "JustFreshKicks",
+      "source_url": "https://justfreshkicks.com/air-jordan-1-low-mm-sail-ja0695-100-2/",
+      "thumbnail": "/drops/thumbs/6067acfdc66e.webp",
+      "published": "2026-12-04T15:57:57",
+      "relative_time": "today",
+      "score": 2.4,
+      "release_badge": "Drops Next Month"
     },
     {
       "id": "b93ad2a4614e",
@@ -63,30 +75,6 @@
       "release_badge": ""
     },
     {
-      "id": "5e6812a8c5f3",
-      "pillar": "sneakers",
-      "title": "Air Jordan 1 Low SE “Black/Metallic Silver” Releases Spring 2027",
-      "source": "JustFreshKicks",
-      "source_url": "https://justfreshkicks.com/air-jordan-1-low-se-black-metallic-silver-ir2053-001/",
-      "thumbnail": "/drops/thumbs/5e6812a8c5f3.webp",
-      "published": "2026-12-02T12:17:25",
-      "relative_time": "today",
-      "score": 2.0,
-      "release_badge": ""
-    },
-    {
-      "id": "5ee11702a091",
-      "pillar": "sneakers",
-      "title": "Air Jordan 4 Sizing Guide: Do Jordan 4s Fit True to Size?",
-      "source": "JustFreshKicks",
-      "source_url": "https://justfreshkicks.com/air-jordan-4-sizing-guide/",
-      "thumbnail": "/drops/thumbs/5ee11702a091.jpg",
-      "published": "2026-12-01T20:32:14",
-      "relative_time": "today",
-      "score": 2.0,
-      "release_badge": ""
-    },
-    {
       "id": "0abfaadb2746",
       "pillar": "sneakers",
       "title": "Air Jordan 4 “Georgetown” Releases February 2027",
@@ -94,6 +82,18 @@
       "source_url": "https://www.sneakerfiles.com/air-jordan-4-georgetown-2027/",
       "thumbnail": "/drops/thumbs/0abfaadb2746.jpg",
       "published": "2026-11-30T23:51:50",
+      "relative_time": "today",
+      "score": 2.0,
+      "release_badge": ""
+    },
+    {
+      "id": "69649c0bcf78",
+      "pillar": "sneakers",
+      "title": "Undefeated x Air Jordan 5 “Moon Fossil” Releases February 2027",
+      "source": "Sneakerfiles",
+      "source_url": "https://www.sneakerfiles.com/undefeated-air-jordan-5-moon-fossil/",
+      "thumbnail": "/drops/thumbs/69649c0bcf78.jpg",
+      "published": "2026-11-30T23:39:36",
       "relative_time": "today",
       "score": 2.0,
       "release_badge": ""
@@ -291,12 +291,12 @@
       "release_badge": ""
     },
     {
-      "id": "b8b28ad279ab",
+      "id": "3cd77427a714",
       "pillar": "gaming",
-      "title": "Walkthrough GTA 6 Chapter 1 Walkthrough: Let us guide you through the first eight hours of the game",
+      "title": "GTA 6 development archives will be preserved at the National Library of France",
       "source": "GamesRadar",
-      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/",
-      "thumbnail": "/drops/thumbs/b8b28ad279ab.jpg",
+      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
+      "thumbnail": "/drops/thumbs/3cd77427a714.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -309,6 +309,18 @@
       "source": "Gameranx",
       "source_url": "https://gameranx.com/updates/id/564538/article/gta-6-has-the-first-video-game-soundtrack-which-hits-the-billboard-top-200-ever/",
       "thumbnail": "/drops/thumbs/29869888e6f5.jpg",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
+      "id": "b8b28ad279ab",
+      "pillar": "gaming",
+      "title": "Walkthrough GTA 6 Chapter 1 Walkthrough: Let us guide you through the first eight hours of the game",
+      "source": "GamesRadar",
+      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/",
+      "thumbnail": "/drops/thumbs/b8b28ad279ab.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -329,7 +341,7 @@
     {
       "id": "9262df7795a9",
       "pillar": "gaming",
-      "title": "Divinity makes Baldur's Gate 3 \"look like it was a linear game,\" Larian boss Swen Vincke says",
+      "title": "Divinity makes Baldur's Gate 3 \"look like it was a linear game,\" Larian boss Swen Vincke says 5 Comments",
       "source": "GamesRadar",
       "source_url": "https://www.gamesradar.com/games/rpg/divinity-makes-baldurs-gate-3-look-like-it-was-a-linear-game-larian-boss-swen-vincke-says-weve-never-done-something-like-this-before/",
       "thumbnail": "/drops/thumbs/9262df7795a9.jpg",
@@ -373,18 +385,6 @@
       "relative_time": "today",
       "score": 1.0,
       "release_badge": ""
-    },
-    {
-      "id": "f0e9631eef9a",
-      "pillar": "gaming",
-      "title": "News New Wolverine PS5 Patch Adds Suit, More Combat Trials, and Permadeath Mode for Free",
-      "source": "PushSquare",
-      "source_url": "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free",
-      "thumbnail": "/drops/thumbs/f0e9631eef9a.jpg",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
     }
   ],
   "homepage": [
@@ -392,7 +392,7 @@
     "423298061ad7",
     "959632b05ca3",
     "26ee8f804397",
-    "b93ad2a4614e",
-    "b8b28ad279ab"
+    "6067acfdc66e",
+    "3cd77427a714"
   ]
 }
