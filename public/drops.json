@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-04T03:48:12+00:00",
+  "generated_utc": "2026-12-04T06:50:27+00:00",
   "items": [
     {
       "id": "a04c5c294aa2",
@@ -255,24 +255,24 @@
       "release_badge": ""
     },
     {
-      "id": "22b34f84ffef",
+      "id": "444336fa00aa",
       "pillar": "anime",
-      "title": "Izumi Takemoto's Kuru Hi mo Neko Meewaku Manga Gets TV Anime Next Spring",
+      "title": "Akane-banashi Season 2 Anime Debuts on Netflix Worldwide on January 10",
       "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-12-03/izumi-takemoto-kuru-hi-mo-neko-meewaku-manga-gets-tv-anime-next-spring/.244449",
-      "thumbnail": "/drops/thumbs/22b34f84ffef.jpg",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-12-04/akane-banashi-season-2-anime-debuts-on-netflix-worldwide-on-january-10/.244455",
+      "thumbnail": "/drops/thumbs/444336fa00aa.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
       "release_badge": ""
     },
     {
-      "id": "5aaec5401355",
+      "id": "3b539f38cf1f",
       "pillar": "anime",
-      "title": "Doom Breaker Action Fantasy Webtoon Gets Anime in 2027",
+      "title": "Senren * Banka Anime Reveals Staff, April Debut, Deregula Production",
       "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435",
-      "thumbnail": "/drops/thumbs/5aaec5401355.jpg",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-12-03/senren-banka-anime-reveals-staff-april-debut-deregula-production/.244453",
+      "thumbnail": "/drops/thumbs/3b539f38cf1f.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -285,6 +285,18 @@
       "source": "Polygon/Anime",
       "source_url": "https://www.polygon.com/netflix-home-of-anime-official-hub/",
       "thumbnail": "/drops/thumbs/2d10d083c03a.jpg",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
+      "id": "94fb304926a8",
+      "pillar": "gaming",
+      "title": "News GTA 6 Had a Profound Impact on Other AAA PS5 Games",
+      "source": "PushSquare",
+      "source_url": "https://www.pushsquare.com/news/2026/12/gta-6-had-a-profound-impact-on-other-aaa-ps5-games",
+      "thumbnail": "/drops/thumbs/94fb304926a8.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -363,24 +375,12 @@
       "release_badge": ""
     },
     {
-      "id": "7cfc9c029874",
+      "id": "d0e03794c7cd",
       "pillar": "gaming",
-      "title": "News Guilty Gear Strive's Next Guest Character Must Be a Big Deal, Because It's a Game Awards Reveal",
-      "source": "PushSquare",
-      "source_url": "https://www.pushsquare.com/news/2026/12/guilty-gear-strives-next-guest-character-must-be-a-big-deal-because-its-a-game-awards-reveal",
-      "thumbnail": "/drops/thumbs/7cfc9c029874.jpg",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
-      "id": "271911a0f225",
-      "pillar": "gaming",
-      "title": "News New Halo Developer Announced as Methodical Games, Under Activision",
-      "source": "PushSquare",
-      "source_url": "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision",
-      "thumbnail": "/drops/thumbs/271911a0f225.jpg",
+      "title": "Activision puts a new studio in charge of Halo, led by veterans of Titanfall, Destiny, Call of Duty",
+      "source": "GamesRadar",
+      "source_url": "https://www.gamesradar.com/games/halo/activision-puts-a-new-studio-in-charge-of-halo-led-by-veterans-of-titanfall-destiny-call-of-duty-and-other-fps-greats/",
+      "thumbnail": "/drops/thumbs/d0e03794c7cd.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -393,6 +393,6 @@
     "959632b05ca3",
     "26ee8f804397",
     "b93ad2a4614e",
-    "b13dc85722b9"
+    "94fb304926a8"
   ]
 }

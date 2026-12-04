@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-04T03:48:12+00:00",
+  "generated_utc": "2026-12-04T06:50:27+00:00",
   "source": "drops_feed_direct_scrape",
   "items": [
     {
@@ -151,15 +151,15 @@
       "article_slug": null
     },
     {
-      "title": "Izumi Takemoto's Kuru Hi mo Neko Meewaku Manga Gets TV Anime Next Spring",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-03/izumi-takemoto-kuru-hi-mo-neko-meewaku-manga-gets-tv-anime-next-spring/.244449",
+      "title": "Akane-banashi Season 2 Anime Debuts on Netflix Worldwide on January 10",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-04/akane-banashi-season-2-anime-debuts-on-netflix-worldwide-on-january-10/.244455",
       "pillar": "anime",
       "score": 1.0,
       "article_slug": null
     },
     {
-      "title": "Doom Breaker Action Fantasy Webtoon Gets Anime in 2027",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435",
+      "title": "Senren * Banka Anime Reveals Staff, April Debut, Deregula Production",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-03/senren-banka-anime-reveals-staff-april-debut-deregula-production/.244453",
       "pillar": "anime",
       "score": 1.0,
       "article_slug": null
@@ -168,6 +168,13 @@
       "title": "Netflix finally launches official anime hub to compete with Crunchyroll",
       "url": "https://www.polygon.com/netflix-home-of-anime-official-hub/",
       "pillar": "anime",
+      "score": 1.0,
+      "article_slug": null
+    },
+    {
+      "title": "News GTA 6 Had a Profound Impact on Other AAA PS5 Games",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6-had-a-profound-impact-on-other-aaa-ps5-games",
+      "pillar": "gaming",
       "score": 1.0,
       "article_slug": null
     },
@@ -214,15 +221,8 @@
       "article_slug": null
     },
     {
-      "title": "News Guilty Gear Strive's Next Guest Character Must Be a Big Deal, Because It's a Game Awards Reveal",
-      "url": "https://www.pushsquare.com/news/2026/12/guilty-gear-strives-next-guest-character-must-be-a-big-deal-because-its-a-game-awards-reveal",
-      "pillar": "gaming",
-      "score": 1.0,
-      "article_slug": null
-    },
-    {
-      "title": "News New Halo Developer Announced as Methodical Games, Under Activision",
-      "url": "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision",
+      "title": "Activision puts a new studio in charge of Halo, led by veterans of Titanfall, Destiny, Call of Duty",
+      "url": "https://www.gamesradar.com/games/halo/activision-puts-a-new-studio-in-charge-of-halo-led-by-veterans-of-titanfall-destiny-call-of-duty-and-other-fps-greats/",
       "pillar": "gaming",
       "score": 1.0,
       "article_slug": null
