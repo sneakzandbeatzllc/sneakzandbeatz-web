@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-04T16:36:12+00:00",
+  "generated_utc": "2026-12-04T19:50:53+00:00",
   "items": [
     {
       "id": "a04c5c294aa2",
@@ -291,12 +291,12 @@
       "release_badge": ""
     },
     {
-      "id": "b13dc85722b9",
+      "id": "b8b28ad279ab",
       "pillar": "gaming",
-      "title": "GTA 6 I learned to love GTA 6's Criminal Profile system after staining my car with blood in a brutal fight",
+      "title": "Walkthrough GTA 6 Chapter 1 Walkthrough: Let us guide you through the first eight hours of the game",
       "source": "GamesRadar",
-      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/after-staining-my-car-with-blood-ive-realized-gta-6s-shifting-criminal-profile-helps-shape-my-story-rather-than-being-a-punishment/",
-      "thumbnail": "/drops/thumbs/b13dc85722b9.jpg",
+      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/",
+      "thumbnail": "/drops/thumbs/b8b28ad279ab.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -309,18 +309,6 @@
       "source": "Gameranx",
       "source_url": "https://gameranx.com/updates/id/564538/article/gta-6-has-the-first-video-game-soundtrack-which-hits-the-billboard-top-200-ever/",
       "thumbnail": "/drops/thumbs/29869888e6f5.jpg",
-      "published": "",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
-      "id": "b8b28ad279ab",
-      "pillar": "gaming",
-      "title": "Walkthrough GTA 6 Chapter 1 Walkthrough: Let us guide you through the first eight hours of the game",
-      "source": "GamesRadar",
-      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/",
-      "thumbnail": "/drops/thumbs/b8b28ad279ab.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -363,24 +351,36 @@
       "release_badge": ""
     },
     {
-      "id": "f0e9631eef9a",
+      "id": "30c34382dc4c",
       "pillar": "gaming",
-      "title": "News New Wolverine PS5 Patch Adds Suit, More Combat Trials, and Permadeath Mode for Free",
+      "title": "Hardware Review PlayStation Pulse Wireless Headset - Essential PS5 Accessory Punches Above Its Weight",
       "source": "PushSquare",
-      "source_url": "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free",
-      "thumbnail": "/drops/thumbs/f0e9631eef9a.jpg",
+      "source_url": "https://www.pushsquare.com/features/hardware-review-playstation-pulse-wireless-headset-essential-ps5-accessory-punches-above-its-weight",
+      "thumbnail": "/drops/thumbs/30c34382dc4c.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
       "release_badge": ""
     },
     {
-      "id": "4bc1b318e158",
+      "id": "f56ad8ea5fe4",
       "pillar": "gaming",
-      "title": "News Level-5 Says You Can't Post Professor Layton Puzzle Solutions Online",
+      "title": "Poll Vote for Your PS5 Game of the Year 2026",
       "source": "PushSquare",
-      "source_url": "https://www.pushsquare.com/news/2026/12/level-5-says-you-cant-post-professor-layton-puzzle-solutions-online",
-      "thumbnail": "/drops/thumbs/4bc1b318e158.jpg",
+      "source_url": "https://www.pushsquare.com/features/poll-vote-for-your-ps5-game-of-the-year-2026",
+      "thumbnail": "/drops/thumbs/f56ad8ea5fe4.jpg",
+      "published": "",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
+      "id": "f0e9631eef9a",
+      "pillar": "gaming",
+      "title": "News New Wolverine PS5 Patch Adds Suit, More Combat Trials, and Permadeath Mode for Free",
+      "source": "PushSquare",
+      "source_url": "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free",
+      "thumbnail": "/drops/thumbs/f0e9631eef9a.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -393,6 +393,6 @@
     "959632b05ca3",
     "26ee8f804397",
     "b93ad2a4614e",
-    "b13dc85722b9"
+    "b8b28ad279ab"
   ]
 }
