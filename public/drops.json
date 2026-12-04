@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-04T07:00:09+00:00",
+  "generated_utc": "2026-12-04T10:05:57+00:00",
   "items": [
     {
       "id": "a04c5c294aa2",
@@ -99,6 +99,18 @@
       "release_badge": ""
     },
     {
+      "id": "c7c94caa2819",
+      "pillar": "hiphop",
+      "title": "‘The Tequila Empire’ Returns for Season 2 as Rob Fitzpatrick Appoints Marco Robinson to Write and Direct Hit Reality TV Series",
+      "source": "The Source",
+      "source_url": "https://thesource.com/2026/12/04/the-tequila-empire-returns-for-season-2-as-rob-fitzpatrick-appoints-marco-robinson-to-write-and-direct-hit-reality-tv-series/",
+      "thumbnail": null,
+      "published": "2026-12-04T00:39:00",
+      "relative_time": "today",
+      "score": 1.0,
+      "release_badge": ""
+    },
+    {
       "id": "25a5b160f56f",
       "pillar": "hiphop",
       "title": "Jodeci Celebrates 35 Years of Forever My Lady With 35-City Tour",
@@ -183,18 +195,6 @@
       "release_badge": ""
     },
     {
-      "id": "a63ea1dc452e",
-      "pillar": "hiphop",
-      "title": "Joe Budden Delivers Searing Response to Meek Mill’s Online Disses on Latest ‘JBP’ Episode",
-      "source": "The Source",
-      "source_url": "https://thesource.com/2026/12/03/joe-budden-delivers-searing-response-to-meek-mills-online-disses-on-latest-jbp-episode/",
-      "thumbnail": "/drops/thumbs/a63ea1dc452e.jpg",
-      "published": "2026-12-03T03:03:00",
-      "relative_time": "today",
-      "score": 1.0,
-      "release_badge": ""
-    },
-    {
       "id": "26ee8f804397",
       "pillar": "anime",
       "title": "MAPPA Is Quietly Dropping One Final Attack On Titan Project In 7 Days",
@@ -255,24 +255,24 @@
       "release_badge": ""
     },
     {
-      "id": "444336fa00aa",
+      "id": "92a4e34a535d",
       "pillar": "anime",
-      "title": "Akane-banashi Season 2 Anime Debuts on Netflix Worldwide on January 10",
+      "title": "Fudou Fudono's Sagami-san wa Nisemono Manga Gets Live-Action Series",
       "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-12-04/akane-banashi-season-2-anime-debuts-on-netflix-worldwide-on-january-10/.244455",
-      "thumbnail": "/drops/thumbs/444336fa00aa.jpg",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-12-04/fudou-fudono-sagami-san-wa-nisemono-manga-gets-live-action-series/.244454",
+      "thumbnail": "/drops/thumbs/92a4e34a535d.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
       "release_badge": ""
     },
     {
-      "id": "3b539f38cf1f",
+      "id": "444336fa00aa",
       "pillar": "anime",
-      "title": "Senren * Banka Anime Reveals Staff, April Debut, Deregula Production",
+      "title": "Akane-banashi Season 2 Anime Debuts on Netflix Worldwide on January 10",
       "source": "AnimeNewsNetwork",
-      "source_url": "https://www.animenewsnetwork.com/news/2026-12-03/senren-banka-anime-reveals-staff-april-debut-deregula-production/.244453",
-      "thumbnail": "/drops/thumbs/3b539f38cf1f.jpg",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-12-04/akane-banashi-season-2-anime-debuts-on-netflix-worldwide-on-january-10/.244455",
+      "thumbnail": "/drops/thumbs/444336fa00aa.jpg",
       "published": "",
       "relative_time": "today",
       "score": 1.0,
@@ -389,7 +389,7 @@
   ],
   "homepage": [
     "a04c5c294aa2",
-    "25a5b160f56f",
+    "c7c94caa2819",
     "959632b05ca3",
     "26ee8f804397",
     "b93ad2a4614e",
